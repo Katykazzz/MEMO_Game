@@ -9,6 +9,7 @@ LevelConfig getLevelConfig(int level) {
 		config.turnTime = 0;
 		config.penaltyTime = 0;
 		config.maxHints = 3;
+		config.memoryTime = 15.0f;
 		break;
 	}
 	case 2: {
@@ -18,6 +19,7 @@ LevelConfig getLevelConfig(int level) {
 		config.turnTime = 30.0f;
 		config.penaltyTime = 2;
 		config.maxHints = 2;
+		config.memoryTime = 15.0f;
 		break;
 	}
 	case 3: {
@@ -27,6 +29,7 @@ LevelConfig getLevelConfig(int level) {
 		config.turnTime = 15.0f;
 		config.penaltyTime = 3;
 		config.maxHints = 1;
+		config.memoryTime = 15.0f;
 		break;
 	}
 	default: {
@@ -36,6 +39,7 @@ LevelConfig getLevelConfig(int level) {
 		config.turnTime = 0;
 		config.penaltyTime = 0;
 		config.maxHints = 3;
+		config.memoryTime = 20.0f;
 		break;
 	}
 	}

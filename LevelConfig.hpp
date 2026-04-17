@@ -7,6 +7,7 @@ struct LevelConfig {
 	float turnTime;
 	int penaltyTime;
 	int maxHints;
+	float memoryTime;
 };
 LevelConfig getLevelConfig(int level);
 #endif;
