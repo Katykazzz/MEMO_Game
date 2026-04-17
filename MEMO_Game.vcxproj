@@ -137,11 +137,17 @@
   <ItemGroup>
     <ClCompile Include="Board.cpp" />
     <ClCompile Include="card.cpp" />
+    <ClCompile Include="GameState.cpp" />
+    <ClCompile Include="GraphicBoard.cpp" />
+    <ClCompile Include="LevelConfig.cpp" />
     <ClCompile Include="MEMO_Game.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Board.hpp" />
     <ClInclude Include="Card.hpp" />
+    <ClInclude Include="GameState.hpp" />
+    <ClInclude Include="GraphicBoard.hpp" />
+    <ClInclude Include="LevelConfig.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
